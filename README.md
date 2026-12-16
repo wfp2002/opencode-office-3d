@@ -9,9 +9,9 @@ npm install
 
 npm run setup (aqui escolher a opcao 3 pra nao instalar nada, nem plugin do claude, sera usado direto do banco de dados do opencode)
 
-# 3. Instala integração OpenCode (configura C:\Users\Usuario\.config\opencode\opencode.json) -> Global
+# 3. Instala integração OpenCode (configura C:\Users\Usuario\\.config\opencode\opencode.json) -> Global
 
-npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\.config\opencode\opencode.json" --yes
+npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\\.config\opencode\opencode.json" --yes
 
 O que npm run setup faz..:
 
