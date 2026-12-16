@@ -13,6 +13,25 @@ npm run setup (aqui escolher a opcao 3 pra nao instalar nada, nem plugin do clau
 
 npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\.config\opencode\opencode.json" --yes
 
+O que npm run setup faz:
+
+Cria ~/.agent-office-3d/config.json com token aleatório
+
+Builda o projeto (app + server)
+
+Detecta OpenCode/Claude Code
+
+Pergunta onde instalar hooks (opcional)
+
+O que hooks:opencode:install faz:
+
+Copia poller para ~/.agent-office-3d/bin/
+
+Adiciona entrada no ~/.config/opencode/opencode.json apontando pro poller
+
+Configura token/porta automaticamente
+
+
 # 4. Inicia o serviço
 
 npm start
