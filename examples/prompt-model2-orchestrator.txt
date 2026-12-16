@@ -1,0 +1,64 @@
+Ou enviar apenas essa para o agente orchestrador:
+
+Quero testar sua capacidade de orquestração multiagente neste projeto.
+
+Sua missão é coordenar uma auditoria técnica completa do TodoList.
+
+IMPORTANTE: quero testar a delegação real, não apenas simular uma equipe.
+
+DELEGAÇÃO:
+
+Chame o subagente @architect para analisar:
+Estrutura do projeto.
+Arquitetura.
+Organização dos módulos.
+Acoplamento.
+Escalabilidade.
+Chame o subagente @reviewer para analisar:
+Qualidade do código.
+Bugs.
+Duplicações.
+Problemas de manutenção.
+Boas práticas.
+Chame o subagente @security para analisar:
+Vulnerabilidades.
+XSS.
+Validação de entradas.
+Armazenamento de dados.
+Autenticação e autorização.
+
+EXECUÇÃO:
+
+Acione os três subagentes por meio da ferramenta de delegação do OpenCode.
+Execute as três análises em paralelo.
+Utilize sessões independentes.
+Forneça a cada agente o contexto do projeto.
+Aguarde os três resultados.
+Não faça você mesmo o trabalho que foi delegado.
+Não invente resultados de agentes que não foram chamados.
+
+RESTRIÇÕES:
+
+Não modificar arquivos.
+Não instalar dependências.
+Não alterar banco de dados.
+Não executar operações destrutivas.
+Apenas leitura e análise.
+
+CONSOLIDAÇÃO:
+
+Quando os três agentes terminarem, apresente:
+
+Resultado individual de cada especialista.
+Problemas encontrados e evidências.
+Classificação de severidade.
+Problemas identificados por mais de um agente.
+Recomendações prioritárias.
+Plano de ação sugerido.
+
+No final, informe explicitamente:
+
+Quais agentes foram realmente acionados.
+Se trabalharam em paralelo.
+Quais tarefas foram concluídas.
+Se houve alguma falha na delegação.

@@ -1,0 +1,67 @@
+1.  Enviar esse conteundo para o Agente PLAN
+
+Quero realizar uma avaliação técnica completa deste projeto antes de iniciar novas implementações.
+
+Utilize os subagentes especializados disponíveis para realizar uma análise independente.
+
+Distribua as seguintes atividades:
+
+ARCHITECT
+Analise a arquitetura atual.
+Identifique problemas de organização, acoplamento e escalabilidade.
+Avalie os padrões arquiteturais utilizados.
+Proponha melhorias.
+REVIEWER
+Analise a qualidade do código.
+Identifique possíveis bugs.
+Verifique duplicações e problemas de manutenção.
+Avalie a organização e consistência da implementação.
+SECURITY
+Analise a segurança da aplicação.
+Verifique autenticação e autorização.
+Identifique possíveis vulnerabilidades.
+Avalie exposição de dados sensíveis e configurações inseguras.
+
+INSTRUÇÕES:
+
+Os três agentes devem trabalhar de forma independente.
+Execute as análises em paralelo sempre que possível.
+Não modifique nenhum arquivo.
+Não instale dependências.
+Não execute operações destrutivas.
+Não faça alterações no banco de dados.
+Utilize evidências reais encontradas no projeto.
+Não invente problemas.
+
+Ao final, consolide os resultados em um único relatório contendo:
+
+Diagnóstico geral do projeto.
+Análise arquitetural.
+Problemas de qualidade de código.
+Vulnerabilidades identificadas.
+Classificação de severidade.
+Recomendações de melhorias.
+Plano de ação priorizado.
+
+Separe claramente os problemas encontrados por cada especialista.
+
+Não inicie nenhuma implementação sem minha autorização.
+
+===================================================================================
+
+2. Após o plan fazer o planejamento ira perguntar se pode implantar envia isso para o PLAN
+
+Aprovado. Pode sair do Plan mode e executar as três análises utilizando os subagentes Architect, Reviewer e Security.
+
+Quero que você delegue efetivamente cada atividade ao respectivo subagente, preferencialmente em paralelo, utilizando sessões independentes.
+
+Não faça a análise diretamente se puder delegá-la aos especialistas.
+
+Mantenha todas as restrições estabelecidas:
+
+Não modificar arquivos.
+Não instalar dependências.
+Não executar operações destrutivas.
+Não alterar banco de dados.
+
+Após receber os três relatórios, consolide os resultados e apresente o plano de ação priorizado.
