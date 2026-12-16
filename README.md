@@ -15,7 +15,7 @@ npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\.config\open
 
 O que npm run setup faz:
 
-Cria ~/.agent-office-3d/config.json com token aleatório
+Cria C:\Users\Usuario\.agent-office-3d\config.json com token aleatório
 
 Builda o projeto (app + server)
 
@@ -25,9 +25,9 @@ Pergunta onde instalar hooks (opcional)
 
 O que hooks:opencode:install faz:
 
-Copia poller para ~/.agent-office-3d/bin/
+Copia poller para C:\Users\Usuario\.agent-office-3d\bin\
 
-Adiciona entrada no ~/.config/opencode/opencode.json apontando pro poller
+Adiciona entrada no C:\Users\Usuario\.config\opencode\opencode.json apontando pro poller
 
 Configura token/porta automaticamente
 
