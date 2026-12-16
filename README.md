@@ -56,6 +56,8 @@ Os modelos de prompt estao dentro do diretorio --examples-- desse repo para usar
 
 Apos executar os prompts pode checar no office 3d web os funcionarios entrando no ofiice e fazendo suas atividades
 
+# 7. Modelo de opencode.json pra colar dentro da pasta do projeto para habilitar o MCP doi PlayWright para testar abrindo navegador web.
 
+O arquivo opencode-modelo-mcp.json esta dentro da pasta --examples-- desse repo, so salvar na pasta do projeto que esta usando como opencode.json
 
 
