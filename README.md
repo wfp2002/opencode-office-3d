@@ -13,6 +13,8 @@ npm run setup (aqui escolher a opcao 3 pra nao instalar nada, nem plugin do clau
 
 npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\\.config\opencode\opencode.json" --yes
 
+-> Pode ser que ao rodar o comando acima aparece que o opencode nao esta instalado ou nao encontrado, é que o script busca o opencode.exe e o cli se chama opencode-cli.exe entao apenas faca uma copia do opencode-cli.exe para opencode.exe no diretorio (C:\Users\Usuario\AppData\Local\Programs\ai.opencode.desktop\resources)
+
 O que npm run setup faz..:
 
 Cria C:\Users\Usuario\\.agent-office-3d\config.json com token aleatório
