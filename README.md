@@ -42,15 +42,18 @@ npm start
 
 Os arquivos estao dentro da pasta --examples-- desse repo para ser copiado para o diretorio do projeto que for trabalhar para usar os agentes
 
-architect.md
+architect.md (como mode: subagente)
 
-orchestrator.md
+reviewer.md (como mode: subagente)
+
+security.md (como mode: subagente)
+
+orchestrator.md (como mode: primary)
 
 # 6. Prompt modelos para usar os agentes
 
 Os modelos de prompt estao dentro do diretorio --examples-- desse repo para usar com o projeto selecionando o agente orchestrator na barra do opencode e colando os prompts de exemplo para analisar o projeto.
 
-reviewer.md
 
-security.md
+
 
