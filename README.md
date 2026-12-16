@@ -1,26 +1,17 @@
-Claro! Organizei o README com a formatação padrão do GitHub, usando títulos hierárquicos, blocos de código, listas, destaques e caminhos formatados. Não alterei o conteúdo nem os comandos, apenas a apresentação.
-
-Escrita
-
 OpenCode Office 3D - Instalação e Configuração
-
 1. Clone o repositório e instale as dependências
-
 bash
-
 git clone https://github.com/wfp2002/opencode-office-3d.git
 
 cd opencode-office-3d
 
 npm install
 
-
 2. Setup
 
 Execute o comando abaixo para criar a configuração, gerar o token, realizar o build e detectar o OpenCode:
 
 bash
-
 npm run setup
 
 
@@ -33,20 +24,16 @@ C:\Users\Usuario\.agent-office-3d\config.json
 Esse arquivo contém as configurações para o comportamento dos agentes 3D.
 
 O que o npm run setup faz?
-
-- Cria C:\Users\Usuario\.agent-office-3d\config.json com token aleatório.
-- Builda o projeto (app + server).
-- Detecta OpenCode/Claude Code.
-- Pergunta onde instalar hooks (opcional).
-
+Cria C:\Users\Usuario\.agent-office-3d\config.json com token aleatório.
+Builda o projeto (app + server).
+Detecta OpenCode/Claude Code.
+Pergunta onde instalar hooks (opcional).
 3. Instalação da integração OpenCode (Global)
 
 Execute o comando abaixo para configurar a integração globalmente no OpenCode:
 
 bash
-
 npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\.config\opencode\opencode.json" --yes
-
 
 Possível problema durante a instalação
 
@@ -59,17 +46,12 @@ Solução: Basta fazer uma cópia do arquivo opencode-cli.exe e renomeá-la para
 C:\Users\Usuario\AppData\Local\Programs\ai.opencode.desktop\resources
 
 O que o hooks:opencode:install faz?
-
-- Copia o poller para C:\Users\Usuario\.agent-office-3d\bin\.
-- Adiciona uma entrada no arquivo C:\Users\Usuario\.config\opencode\opencode.json apontando para o poller.
-- Configura token/porta automaticamente.
-
+Copia o poller para C:\Users\Usuario\.agent-office-3d\bin\.
+Adiciona uma entrada no arquivo C:\Users\Usuario\.config\opencode\opencode.json apontando para o poller.
+Configura token/porta automaticamente.
 4. Inicie o serviço
-
 bash
-
 npm start
-
 
 5. Crie os agentes dentro do projeto
 
@@ -83,21 +65,20 @@ Os arquivos estão disponíveis dentro da pasta examples deste repositório. Bas
 
 Crie os seguintes agentes:
 
-Arquivo | Mode
-architect.md | subagente
-reviewer.md | subagente
-security.md | subagente
-orchestrator.md | primary
-
+Arquivo	Mode
+architect.md	subagente
+reviewer.md	subagente
+security.md	subagente
+orchestrator.md	primary
 6. Modelos de prompts para utilizar os agentes
 
 Os modelos de prompts estão disponíveis dentro do diretório examples deste repositório.
 
 Para utilizá-los:
 
-1. Abra o projeto no OpenCode.
-2. Selecione o agente orchestrator na barra do OpenCode.
-3. Copie e cole os prompts de exemplo para analisar o projeto.
+Abra o projeto no OpenCode.
+Selecione o agente orchestrator na barra do OpenCode.
+Copie e cole os prompts de exemplo para analisar o projeto.
 
 Após executar os prompts, você poderá verificar no Office 3D Web os funcionários entrando no escritório e realizando suas atividades.
 
