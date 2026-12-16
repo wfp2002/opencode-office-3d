@@ -1,5 +1,5 @@
 # 1. Clone e instale dependências
-git clone <seu-repo>
+git clone https://github.com/wfp2002/opencode-office-3d.git
 
 cd agent-office-3d
 
