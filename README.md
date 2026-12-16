@@ -40,7 +40,7 @@ npm start
 
 # 5. Criar alguns agents dentro do projeto que for trabalhar por exemplo: (C:\Users\Usuario\Documents\Opencode-Projects\Todolist\\.opencode\agents) criar os arquivos: 
 
-Os arquivos estao dentro da pasta examples desse repo para ser copiado para o diretorio do projeto que for trabalhar para usar os agentes
+Os arquivos estao dentro da pasta --examples-- desse repo para ser copiado para o diretorio do projeto que for trabalhar para usar os agentes
 
 architect.md
 
