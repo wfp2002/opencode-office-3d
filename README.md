@@ -54,6 +54,8 @@ orchestrator.md (como mode: primary)
 
 Os modelos de prompt estao dentro do diretorio --examples-- desse repo para usar com o projeto selecionando o agente orchestrator na barra do opencode e colando os prompts de exemplo para analisar o projeto.
 
+Apos executar os prompts pode checar no office 3d web os funcionarios entrando no ofiice e fazendo suas atividades
+
 
 
 
