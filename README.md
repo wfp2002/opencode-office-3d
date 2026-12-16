@@ -1,15 +1,20 @@
 # 1. Clone e instale dependências
 git clone <seu-repo>
+
 cd agent-office-3d
+
 npm install
 
 # 2. Setup (cria config, token, builda, detecta OpenCode)
+
 npm run setup (aqui escolher a opcao 3 pra nao instalar nada, nem plugin do claude, sera usado direto do banco de dados do opencode)
 
 # 3. Instala integração OpenCode (configura C:\Users\Usuario\.config\opencode\opencode.json) -> Global
+
 npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\.config\opencode\opencode.json" --yes
 
 # 4. Inicia o serviço
+
 npm start
 
 # 5. Criar alguns agents dentro do projeto que for trabalhar por exemplo: (C:\Users\Usuario\Documents\Opencode-Projects\Todolist\.opencode\agents) criar os arquivos: 
