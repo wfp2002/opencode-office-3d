@@ -13,7 +13,7 @@ npm run setup (aqui escolher a opcao 3 pra nao instalar nada, nem plugin do clau
 
 npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\.config\opencode\opencode.json" --yes
 
-O que npm run setup faz:
+O que npm run setup faz..:
 
 Cria C:\Users\Usuario\.agent-office-3d\config.json com token aleatório
 
