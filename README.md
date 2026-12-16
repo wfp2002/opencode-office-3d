@@ -15,7 +15,7 @@ npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\\.config\ope
 
 O que npm run setup faz..:
 
-Cria C:\Users\Usuario\.agent-office-3d\config.json com token aleatório
+Cria C:\Users\Usuario\\.agent-office-3d\config.json com token aleatório
 
 Builda o projeto (app + server)
 
