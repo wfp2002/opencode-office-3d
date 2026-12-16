@@ -25,9 +25,9 @@ Pergunta onde instalar hooks (opcional)
 
 O que hooks:opencode:install faz:
 
-Copia poller para C:\Users\Usuario\.agent-office-3d\bin\
+Copia poller para C:\Users\Usuario\\.agent-office-3d\bin\
 
-Adiciona entrada no C:\Users\Usuario\.config\opencode\opencode.json apontando pro poller
+Adiciona entrada no C:\Users\Usuario\\.config\opencode\opencode.json apontando pro poller
 
 Configura token/porta automaticamente
 
@@ -36,7 +36,7 @@ Configura token/porta automaticamente
 
 npm start
 
-# 5. Criar alguns agents dentro do projeto que for trabalhar por exemplo: (C:\Users\Usuario\Documents\Opencode-Projects\Todolist\.opencode\agents) criar os arquivos: 
+# 5. Criar alguns agents dentro do projeto que for trabalhar por exemplo: (C:\Users\Usuario\Documents\Opencode-Projects\Todolist\\.opencode\agents) criar os arquivos: 
 
 architect.md
 
