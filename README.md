@@ -1,7 +1,7 @@
 # 1. Clone e instale dependências
 git clone https://github.com/wfp2002/opencode-office-3d.git
 
-cd agent-office-3d
+cd opencode-office-3d
 
 npm install
 
