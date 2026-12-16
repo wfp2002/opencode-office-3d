@@ -46,6 +46,10 @@ architect.md
 
 orchestrator.md
 
+# 6. Prompt modelos para usar os agentes
+
+Os modelos de prompt estao dentro do diretorio --examples-- desse repo para usar com o projeto selecionando o agente orchestrator na barra do opencode e colando os prompts de exemplo para analisar o projeto.
+
 reviewer.md
 
 security.md
