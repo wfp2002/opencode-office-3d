@@ -9,6 +9,8 @@ npm install
 
 npm run setup (aqui escolher a opcao 3 pra nao instalar nada, nem plugin do claude, sera usado direto do banco de dados do opencode)
 
+Ele tambem instala o arquivo: C:\Users\Usuario\\.agent-office-3d\config.json com configs para o comportamento dos agentes 3d
+
 # 3. Instala integração OpenCode (configura C:\Users\Usuario\\.config\opencode\opencode.json) -> Global
 
 npm run hooks:opencode:install -- --settings-file "C:\Users\Usuario\\.config\opencode\opencode.json" --yes
